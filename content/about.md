@@ -8,8 +8,8 @@ author = "Arief Koesdwiady"
 I'm Arief, an Indonesian living in the US, previously in Canada. 
 
 ## Experience
-* Applied Scientist II at Amazon, 2023 - Now
-* Tech Lead - AI/ML at General Motors, 2021 - 2023
+* Applied Scientist at Amazon, 2023 - Now
+* Staff AI/ML Specialist at General Motors, 2021 - 2023
 * Senior AI Scientist at General Motors, 2019 - 2020
 * AI Scientist at General Motors, 2018
 * Machine Learning Engineer at Cognitech, 2016 - 2018
